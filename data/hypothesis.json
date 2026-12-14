@@ -16,28 +16,79 @@
     "source": "Braga2018",
     "where": "Fig. 2 (hierarchy of hypotheses) and Methods",
     "branches": [
-      {"id": "1", "name": "Type of interaction", "children": [
-        {"id": "1.1", "name": "A → B", "note": "One non-native affects another; no detected effect back (+/0)."},
-        {"id": "1.2", "name": "A ↔ B", "note": "Both non-natives affect each other (reciprocal)."},
-        {"id": "1.3", "name": "Multi-species", "note": "Three or more non-natives interact."}
-      ]},
-      {"id": "2", "name": "Ecological level", "children": [
-        {"id": "2.1", "name": "Individual", "note": "Resource; survival, growth or reproduction; dispersal; impact on native individuals."},
-        {"id": "2.2", "name": "Population", "note": "Abundance, density or biomass; population dispersal; impact on native population."},
-        {"id": "2.3", "name": "Community", "note": "Composition; richness; diversity; impact on native community."},
-        {"id": "2.4", "name": "Ecosystem", "note": "Not subdivided."}
-      ]}
+      {
+        "id": "1",
+        "name": "Type of interaction",
+        "children": [
+          {
+            "id": "1.1",
+            "name": "A → B",
+            "note": "One non-native affects another; no detected effect back (+/0)."
+          },
+          {
+            "id": "1.2",
+            "name": "A ↔ B",
+            "note": "Both non-natives affect each other (reciprocal)."
+          },
+          {
+            "id": "1.3",
+            "name": "Multi-species",
+            "note": "Three or more non-natives interact."
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "name": "Ecological level",
+        "children": [
+          {
+            "id": "2.1",
+            "name": "Individual",
+            "note": "Resource; survival, growth or reproduction; dispersal; impact on native individuals."
+          },
+          {
+            "id": "2.2",
+            "name": "Population",
+            "note": "Abundance, density or biomass; population dispersal; impact on native population."
+          },
+          {
+            "id": "2.3",
+            "name": "Community",
+            "note": "Composition; richness; diversity; impact on native community."
+          },
+          {
+            "id": "2.4",
+            "name": "Ecosystem",
+            "note": "Not subdivided."
+          }
+        ]
+      }
     ],
-    "excel_notation_note": "The workbook writes interaction types as 'A - B', 'A = B' and 'Multi species interaction'. We read 'A - B' as Braga et al.'s A → B and 'A = B' as A ↔ B (the arrow symbols do not survive in the spreadsheet). This mapping is our interpretation."
+    "excel_notation_note": "The workbook writes interaction types as 'A - B', 'A = B' and 'Multi species interaction'. I read 'A - B' as Braga et al.'s A → B and 'A = B' as A ↔ B (the arrow symbols do not survive in the spreadsheet). This mapping is our interpretation."
   },
   "workbook": {
     "file": "Hi-K_Invasional_meltdown.xlsx",
     "url": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Invasional_meltdown.xlsx",
     "sheet": "Relevant papers",
     "accessed": "2026-12-14",
-    "counts_all": {"Supported": 132, "Questioned": 52, "Undecided": 24, "total": 208},
-    "counts_freshwater": {"Supported": 24, "Questioned": 18, "Undecided": 5, "total": 47},
+    "counts_all": {
+      "Supported": 132,
+      "Questioned": 52,
+      "Undecided": 24,
+      "total": 208
+    },
+    "counts_freshwater": {
+      "Supported": 24,
+      "Questioned": 18,
+      "Undecided": 5,
+      "total": 47
+    },
     "freshwater_note": "47 rows with 'Freshwater' in the habitat column (46 'Freshwater' + 1 'Terrestrial/Freshwater').",
-    "network_node_counts_note": "The website's network node for IMH reports 133 / 25 / 50, slightly different from the workbook rows counted here. We use the workbook."
+    "network_node_counts_note": "The website's network node for IMH reports 133 / 25 / 50, slightly different from the workbook rows counted here. I use the workbook."
+  },
+  "full_meltdown": {
+    "text": "A full meltdown means facilitation among invaders leads to an accelerating increase in the number of introduced species and their impact. Simberloff (2006) judged that this had not yet been conclusively demonstrated; most suggested cases extrapolate from short-term observations of two interacting species.",
+    "source": "Simberloff2006",
+    "where": "Abstract"
   }
 }

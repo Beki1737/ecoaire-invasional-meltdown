@@ -89,7 +89,7 @@
                 "pdf_page": 2,
                 "section": "Introduction"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "H2",
@@ -100,7 +100,7 @@
                 "pdf_page": 3,
                 "section": "Introduction (hypothesis 1)"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "H3",
@@ -111,7 +111,7 @@
                 "pdf_page": 2,
                 "section": "Introduction"
               },
-              "review": "ai_draft"
+              "review": "verified"
             }
           ]
         },
@@ -127,7 +127,7 @@
                 "pdf_page": 3,
                 "section": "Introduction (study design)"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "O2",
@@ -138,7 +138,7 @@
                 "pdf_page": 1,
                 "section": "Abstract"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "O3",
@@ -149,7 +149,7 @@
                 "pdf_page": 4,
                 "section": "Materials and methods: Organisms"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "O4",
@@ -160,7 +160,7 @@
                 "pdf_page": 5,
                 "section": "Materials and methods: Experimental set-up"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "O5",
@@ -171,7 +171,7 @@
                 "pdf_page": 6,
                 "section": "Data analysis"
               },
-              "review": "ai_draft"
+              "review": "verified"
             }
           ]
         },
@@ -187,7 +187,7 @@
                 "pdf_page": 3,
                 "section": "Materials and methods: Organisms"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "C2",
@@ -198,7 +198,7 @@
                 "pdf_page": 4,
                 "section": "Substrata"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "C3",
@@ -209,7 +209,7 @@
                 "pdf_page": 9,
                 "section": "Discussion"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "C4",
@@ -220,7 +220,7 @@
                 "pdf_page": 3,
                 "section": "Materials and methods: Organisms"
               },
-              "review": "ai_draft"
+              "review": "verified"
             }
           ]
         },
@@ -238,7 +238,7 @@
                 "section": "Results",
                 "figure": "Fig. 2"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "E2",
@@ -250,7 +250,7 @@
                 "section": "Results",
                 "table": "Table 1"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "E3",
@@ -262,7 +262,7 @@
                 "section": "Results",
                 "table": "Table 1"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "E4",
@@ -273,7 +273,7 @@
                 "pdf_page": 8,
                 "section": "Discussion"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "E5",
@@ -284,7 +284,7 @@
                 "pdf_page": 10,
                 "section": "Discussion"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "E6",
@@ -295,7 +295,7 @@
                 "pdf_page": 10,
                 "section": "Discussion"
               },
-              "review": "ai_draft"
+              "review": "verified"
             }
           ]
         }
@@ -353,7 +353,7 @@
                 "pdf_page": 2,
                 "section": "Background"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "H2",
@@ -364,7 +364,7 @@
                 "pdf_page": 2,
                 "section": "Background"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "H3",
@@ -375,7 +375,7 @@
                 "pdf_page": 2,
                 "section": "Background (hypotheses)"
               },
-              "review": "ai_draft"
+              "review": "verified"
             }
           ]
         },
@@ -391,7 +391,7 @@
                 "pdf_page": 3,
                 "section": "Methods: Predation experiments"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "O2",
@@ -402,18 +402,18 @@
                 "pdf_page": 3,
                 "section": "Methods: Test conditions"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "O3",
               "label": "Duration",
-              "text": "Short trials so prey in fish guts could still be identified; controls without fish showed under 2% mortality (no amphipod–amphipod predation within 3 h).",
+              "text": "Short trials so prey in fish guts could still be identified. Controls without fish: mortality stayed below 2% with equal-sized amphipods and at most 2.5% with mixed sizes, so amphipods did not eat each other within 3 h (Table 2).",
               "quote": "Test duration of each trial was 3 h.",
               "loc": {
                 "pdf_page": 4,
                 "section": "Methods: Predation experiments"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "O4",
@@ -424,7 +424,7 @@
                 "pdf_page": 4,
                 "section": "Data analysis"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "O5",
@@ -435,7 +435,7 @@
                 "pdf_page": 4,
                 "section": "Methods: Amphipod swimming behaviour"
               },
-              "review": "ai_draft"
+              "review": "verified"
             }
           ]
         },
@@ -451,7 +451,7 @@
                 "pdf_page": 2,
                 "section": "Background"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "C2",
@@ -462,7 +462,7 @@
                 "pdf_page": 2,
                 "section": "Background"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "C3",
@@ -473,7 +473,7 @@
                 "pdf_page": 3,
                 "section": "Methods: Test species"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "C4",
@@ -484,7 +484,7 @@
                 "pdf_page": 10,
                 "section": "Discussion"
               },
-              "review": "ai_draft"
+              "review": "verified"
             }
           ]
         },
@@ -502,7 +502,7 @@
                 "section": "Results",
                 "figure": "Fig. 2"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "E2",
@@ -514,7 +514,7 @@
                 "section": "Results",
                 "table": "Table 3"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "E3",
@@ -526,7 +526,7 @@
                 "section": "Results",
                 "figure": "Fig. 4"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "E4",
@@ -537,7 +537,7 @@
                 "pdf_page": 11,
                 "section": "Discussion"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "E5",
@@ -548,7 +548,7 @@
                 "pdf_page": 11,
                 "section": "Conclusions"
               },
-              "review": "ai_draft"
+              "review": "verified"
             }
           ]
         }
@@ -606,7 +606,7 @@
                 "pdf_page": 2,
                 "section": "Introduction"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "H2",
@@ -617,7 +617,7 @@
                 "pdf_page": 2,
                 "section": "Introduction"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "H3",
@@ -628,7 +628,7 @@
                 "pdf_page": 3,
                 "section": "Introduction (hypotheses)"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "H4",
@@ -639,7 +639,7 @@
                 "pdf_page": 14,
                 "section": "Conclusions"
               },
-              "review": "ai_draft"
+              "review": "verified"
             }
           ]
         },
@@ -655,7 +655,7 @@
                 "pdf_page": 1,
                 "section": "Abstract"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "O2",
@@ -666,7 +666,7 @@
                 "pdf_page": 4,
                 "section": "Materials and methods: Study area"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "O3",
@@ -677,7 +677,7 @@
                 "pdf_page": 6,
                 "section": "Data analysis"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "O4",
@@ -688,7 +688,7 @@
                 "pdf_page": 6,
                 "section": "Data analysis"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "O5",
@@ -699,7 +699,7 @@
                 "pdf_page": 7,
                 "section": "Data analysis"
               },
-              "review": "ai_draft"
+              "review": "verified"
             }
           ]
         },
@@ -716,7 +716,7 @@
                 "section": "Introduction",
                 "table": "Table 1"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "C2",
@@ -727,7 +727,7 @@
                 "pdf_page": 12,
                 "section": "Discussion"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "C3",
@@ -738,7 +738,7 @@
                 "pdf_page": 12,
                 "section": "Discussion"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "C4",
@@ -749,12 +749,12 @@
                 "pdf_page": 14,
                 "section": "Discussion"
               },
-              "review": "ai_draft"
+              "review": "verified"
             }
           ]
         },
         "E": {
-          "summary": "Questions IMH in the impact sense: where quagga replaced zebra, native mussels carried about 10× less dreissenid weight. Impact is inferred from infestation; replacement is inferred, not measured.",
+          "summary": "Questions IMH in the impact sense: where quagga replaced zebra, the weight of attached dreissenids relative to the native host was about 10× lower. Impact is inferred from fouling; replacement is inferred, not measured.",
           "verdict_authors": "questions",
           "items": [
             {
@@ -767,19 +767,19 @@
                 "section": "Results",
                 "figure": "Fig. 2"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "E2",
               "label": "Size of the effect",
-              "text": "D/U about 1 in zebra-dominated waters vs under 0.1 in quagga-dominated lakes.",
+              "text": "Dreissenid-to-host weight ratio (D/U) 0.55 to 1.09 in zebra-dominated waters vs about 0.06 in quagga-dominated lakes Erie and Ontario (Table 1).",
               "quote": "The average D/U ratio in zebra mussel dominated waterbodies was an order of magnitude higher than in quagga mussel-dominated lakes",
               "loc": {
                 "pdf_page": 8,
                 "section": "Results",
                 "table": "Table 1"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "E3",
@@ -790,7 +790,7 @@
                 "pdf_page": 11,
                 "section": "Results"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "E4",
@@ -801,7 +801,7 @@
                 "pdf_page": 12,
                 "section": "Discussion"
               },
-              "review": "ai_draft"
+              "review": "verified"
             },
             {
               "id": "E5",
@@ -812,7 +812,7 @@
                 "pdf_page": 14,
                 "section": "Conclusions"
               },
-              "review": "ai_draft"
+              "review": "verified"
             }
           ]
         }

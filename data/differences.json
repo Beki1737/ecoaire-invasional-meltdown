@@ -81,7 +81,7 @@
       ],
       "title": "Why the answers flip: who the invaders are",
       "one_line": "Beggel's invaders are a predator and a prey-competitor that occupy different niches; Burlakova's are two near-identical mussels competing for the same space.",
-      "why": "Same criterion (C3) and a comparable question, but the species pairs differ. Complementary invaders can add up; congeners that replace each other can cancel out. This is context, which the H-O-C-E 'C' row records.",
+      "why": "Same criterion (C3) and a comparable question, but the species pairs differ. Complementary invaders can add up; congeners that replace each other can lower the combined impact. This is context, which the H-O-C-E 'C' row records.",
       "refs": [
         "beggel2016.C1",
         "beggel2016.E3",
@@ -122,7 +122,7 @@
       ],
       "title": "Every study measures lower than it concludes",
       "one_line": "24-h survival → establishment; 3-h predation → extinction and ecosystem meltdown; fouling rates → community impact.",
-      "why": "All three measure at one ecological level and conclude at a higher one (C5). This is a measurement gap, and it is the main reason none of them alone tests the full, self-reinforcing meltdown idea.",
+      "why": "All three measure at one ecological level and conclude at a higher one (C5). This is a measurement gap, and it is the main reason none of them alone tests the full, self-reinforcing meltdown idea. Simberloff (2006) made the same criticism of the wider literature: most suggested meltdowns extrapolate from short-term observations of two interacting species.",
       "refs": [
         "kobak2014.E5",
         "beggel2016.E5",

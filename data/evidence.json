@@ -1,5 +1,9 @@
 {
-  "label_scale": ["Supported", "Questioned", "Undecided"],
+  "label_scale": [
+    "Supported",
+    "Questioned",
+    "Undecided"
+  ],
   "studies": {
     "kobak2014": {
       "expert": {
@@ -19,9 +23,17 @@
         "outcome": "Survival, Growth and or Reproduction",
         "confidence": "high",
         "rationale": "Clear, statistically supported positive effect of one invader on another's survival. The support is species-specific: the other invasive amphipod (P. robustoides) gained nothing, so 'invaders help invaders' holds for one pair, not for Ponto-Caspian invaders in general.",
-        "refs": ["kobak2014.E1", "kobak2014.E2", "kobak2014.E3"]
+        "refs": [
+          "kobak2014.E1",
+          "kobak2014.E2",
+          "kobak2014.E3"
+        ]
       },
-      "agreement": {"verdict": true, "coding": true, "note": "Agree on verdict and on all coded fields."}
+      "agreement": {
+        "verdict": true,
+        "coding": true,
+        "note": "Agree on verdict and on all coded fields."
+      }
     },
     "beggel2016": {
       "expert": {
@@ -40,10 +52,18 @@
         "level": "Individual",
         "outcome": "Impact",
         "confidence": "medium",
-        "rationale": "Supported in the impact sense (C3): native predation roughly tripled with the invasive amphipod present, but only with shelter. The invaders do not act on each other reciprocally; the effect runs through the native prey, so we would code it as a three-species interaction rather than A ↔ B.",
-        "refs": ["beggel2016.E1", "beggel2016.E2", "beggel2016.E3"]
+        "rationale": "Supported in the impact sense (C3): native predation roughly tripled with the invasive amphipod present, but only with shelter. The invaders do not act on each other reciprocally; the effect runs through the native prey, so I would code it as a three-species interaction rather than A ↔ B.",
+        "refs": [
+          "beggel2016.E1",
+          "beggel2016.E2",
+          "beggel2016.E3"
+        ]
       },
-      "agreement": {"verdict": true, "coding": false, "note": "Agree on verdict. Interaction type: expert 'A = B' (reciprocal), ours 'multi-species', because the measured pathway passes through the native amphipod."}
+      "agreement": {
+        "verdict": true,
+        "coding": false,
+        "note": "Agree on verdict. Interaction type: expert 'A = B' (reciprocal), mine 'multi-species', because the measured pathway passes through the native amphipod."
+      }
     },
     "burlakova2014": {
       "expert": {
@@ -62,10 +82,19 @@
         "level": "Population",
         "outcome": "Impact on native species",
         "confidence": "medium",
-        "rationale": "Questions IMH in the impact sense, but indirectly: the competition between the two mussels is assumed from earlier work, and impact is proxied by fouling. What is measured is fouling of native mussels, so we would code the outcome as impact on natives rather than abundance or density.",
-        "refs": ["burlakova2014.E1", "burlakova2014.E4", "burlakova2014.E5", "burlakova2014.C2"]
+        "rationale": "Questions IMH in the impact sense, but indirectly: the competition between the two mussels is assumed from earlier work, and impact is proxied by fouling. What is measured is fouling of native mussels, so I would code the outcome as impact on natives rather than abundance or density.",
+        "refs": [
+          "burlakova2014.E1",
+          "burlakova2014.E4",
+          "burlakova2014.E5",
+          "burlakova2014.C2"
+        ]
       },
-      "agreement": {"verdict": true, "coding": false, "note": "Agree on verdict. Outcome: expert 'Abundance and or Density', ours 'Impact on native species' (Braga et al. 2018 branch 2.2.3), because the response variable is infestation of native unionids."}
+      "agreement": {
+        "verdict": true,
+        "coding": false,
+        "note": "Agree on verdict. Outcome: expert 'Abundance and or Density', mine 'Impact on native species' (Braga et al. 2018 branch 2.2.3), because the response variable is infestation of native unionids."
+      }
     }
   }
 }

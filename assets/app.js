@@ -55,7 +55,6 @@ async function init() {
   for (const s of D.studyList)
     for (const dim of DIMS) for (const item of s.hoce[dim].items) itemIndex.set(`${s.id}.${item.id}`, { study: s, dim, item });
 
-  document.documentElement.style.setProperty("--study-count", D.studyList.length);
   $("#drawer-close").addEventListener("click", () => closeDrawer(true));
   $("#scrim").addEventListener("click", () => closeDrawer(true));
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && isDrawerOpen()) closeDrawer(true); });
@@ -292,6 +291,11 @@ function renderStart() {
         <blockquote>“${esc(h.original_definition.quote)}”</blockquote>
         <div class="who chips">${srcChip("SVH1999", h.original_definition.where)} ${srcChip("Braga2018", "Introduction")}</div>
       </div>
+      <div class="card definition">
+        <p class="kicker">What a full meltdown would need</p>
+        <p style="margin:0 0 10px">${esc(h.full_meltdown.text)}</p>
+        <div class="who">${srcChip("Simberloff2006", h.full_meltdown.where)}</div>
+      </div>
     </div>
   </section>
 
@@ -312,8 +316,8 @@ function renderStart() {
         Click any cell to see the exact quotes, page numbers and figures behind it.</p></div>
       <div class="card step"><h3>Meaning vs measurement</h3><p>The hypothesis broken into five literature-based criteria.
         A simple rule then labels each difference between studies as a difference in meaning, measurement or context.</p></div>
-      <div class="card step"><h3>Evidence</h3><p>Our verdict for each study next to the Hi Knowledge expert label,
-        with the points where our coding differs and why.</p></div>
+      <div class="card step"><h3>Evidence</h3><p>My verdict for each study next to the Hi Knowledge expert label,
+        with the points where my coding differs and why.</p></div>
     </div>
   </section>
 
@@ -364,7 +368,7 @@ function renderCompare() {
     const cells = D.studyList.map((s) => {
       const d = s.hoce[dim];
       const pages = pagesOf(s, dim).map((p) => (s.printed_page_offset ? p + s.printed_page_offset : p));
-      const verdict = dim === "E" ? verdictChip(D.evidence.studies[s.id].mine.verdict, "Our reading: ") : "";
+      const verdict = dim === "E" ? verdictChip(D.evidence.studies[s.id].mine.verdict, "My reading: ") : "";
       return `<button type="button" class="cell${i === 0 ? " show" : ""}" style="--c:var(--${s.id})" data-study="${s.id}" data-dim="${dim}"
           aria-label="${esc(`${s.short}, ${dims[dim].name}: open ${d.items.length} sources`)}">
         <span class="study-tag">${studyChip(s)}</span>
@@ -428,7 +432,7 @@ function renderMeaning() {
   return `
     <h1 style="margin-bottom:.2em">Meaning vs measurement</h1>
     <p class="lede">When two studies reach different verdicts, is that because they mean different things by “meltdown”,
-      or because they measure the same thing differently? We split the hypothesis into five criteria taken from the literature,
+      or because they measure the same thing differently? I split the hypothesis into five criteria taken from the literature,
       record which ones each study actually tests, and then apply one rule.</p>
     <div class="rule">${Object.entries(rule).map(([k, v]) =>
       `<div class="card" style="--t:var(--${k})"><h3>${TYPE_TEXT[k]}</h3><p>${esc(v)}</p></div>`).join("")}</div>
@@ -499,9 +503,9 @@ function renderEvidence() {
 
   const cards = studies.map(([s, e]) => `
     <article class="card ev" style="--c:var(--${s.id})">
-      <div class="chips">${verdictChip(e.expert.verdict, "Expert: ")} ${verdictChip(e.mine.verdict, "Ours: ")}</div>
+      <div class="chips">${verdictChip(e.expert.verdict, "Expert: ")} ${verdictChip(e.mine.verdict, "Mine: ")}</div>
       <h3>${esc(s.short)}</h3>
-      <table><thead><tr><th></th><th>Hi Knowledge (row ${e.expert.excel_row})</th><th>Our reading</th><th></th></tr></thead>
+      <table><thead><tr><th></th><th>Hi Knowledge (row ${e.expert.excel_row})</th><th>My reading</th><th></th></tr></thead>
         <tbody>${rows(e)}</tbody></table>
       <p class="rationale">${esc(e.mine.rationale)}</p>
       <p class="note">${esc(e.agreement.note)}</p>
@@ -517,9 +521,9 @@ function renderEvidence() {
   const w = (k) => `${((counts[k] / total) * 100).toFixed(1)}%`;
 
   return `
-    <h1 style="margin-bottom:.2em">Evidence: our reading vs the experts</h1>
+    <h1 style="margin-bottom:.2em">Evidence: my reading vs the experts</h1>
     <p class="lede">The Hi Knowledge workbook labels each study as supporting, questioning or undecided on IMH and codes the type
-      of interaction, ecological level and outcome. We coded the same fields from our H-O-C-E extraction and compared.</p>
+      of interaction, ecological level and outcome. I coded the same fields from my H-O-C-E extraction and compared.</p>
 
     <div class="agree-summary">
       <div class="card stat"><b>${verdictAgree} / ${studies.length}</b><span>verdicts agree with the expert label</span></div>
@@ -528,7 +532,7 @@ function renderEvidence() {
     </div>
 
     <section class="section">
-      <div class="section-head"><h2>Study by study</h2><p>Where we code differently, the note says why.</p></div>
+      <div class="section-head"><h2>Study by study</h2><p>Where I code differently, the note says why.</p></div>
       <div class="ev-grid">${cards}</div>
     </section>
 

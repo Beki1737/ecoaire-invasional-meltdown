@@ -21,11 +21,18 @@ const norm = (s) =>
 
 let checked = 0;
 let ok = 0;
+let skipped = 0;
 
 for (const s of studies) {
-  const res = await fetch(s.pdf, { headers: { "User-Agent": "Mozilla/5.0 (quote check)" } });
+  let res;
+  try {
+    res = await fetch(s.pdf, { headers: { "User-Agent": "Mozilla/5.0 (quote check)" } });
+  } catch (e) {
+    res = { ok: false, status: e.cause?.code ?? e.message };
+  }
   if (!res.ok) {
     console.log(`SKIP  ${s.id}: PDF download failed (${res.status}). Open ${s.pdf} and check by hand.`);
+    skipped++;
     continue;
   }
   const doc = await getDocument({ data: new Uint8Array(await res.arrayBuffer()) }).promise;
@@ -51,5 +58,5 @@ for (const s of studies) {
   }
 }
 
-console.log(`\n${ok} of ${checked} quotes found on the stated page.`);
-process.exit(ok === checked ? 0 : 1);
+console.log(`\n${ok} of ${checked} quotes found on the stated page.` + (skipped ? ` ${skipped} PDF(s) could not be downloaded.` : ""));
+process.exit(ok === checked && !skipped ? 0 : 1);

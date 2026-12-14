@@ -139,6 +139,10 @@
         {
           "source": "Braga2018",
           "where": "Fig. 2, branches 1.1 (A → B), 1.2 (A ↔ B), 1.3 (multi-species)"
+        },
+        {
+          "source": "Simberloff2006",
+          "where": "Abstract: proven cases where two invaders each help the other are rare; usually only one partner is aided"
         }
       ],
       "cells": {
@@ -177,11 +181,11 @@
         },
         {
           "source": "Simberloff2006",
-          "where": "Meltdown as amplified impact through community-level positive feedback (as summarised in the IPBES glossary)"
+          "where": "Abstract: a full meltdown (accelerating increase in invaders and impact) not yet conclusively demonstrated; most cases rest on short-term, two-species observations"
         },
         {
           "source": "IPBES2023",
-          "where": "Glossary entry 'invasional meltdown'"
+          "where": "Glossary entry 'invasional meltdown': community-level positive feedback affecting ecosystem functions"
         }
       ],
       "cells": {
