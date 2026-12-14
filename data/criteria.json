@@ -1,0 +1,222 @@
+{
+  "status_legend": {
+    "measured": "Measured directly in this study",
+    "proxy": "Measured through a proxy or only partly",
+    "inferred": "Claimed or assumed, but not measured here",
+    "absent": "Not part of this study's test",
+    "opposite": "Measured, and the opposite was found"
+  },
+  "criteria": [
+    {
+      "id": "C1",
+      "name": "Invaders help invaders",
+      "definition": "A positive effect of one non-native species on another non-native species.",
+      "grounding": [
+        {
+          "source": "SVH1999",
+          "where": "Definition: 'facilitate one another's invasion'"
+        },
+        {
+          "source": "Braga2018",
+          "where": "Methods: a study supports IMH when it shows a positive effect among the studied non-natives"
+        }
+      ],
+      "cells": {
+        "kobak2014": {
+          "status": "measured",
+          "value": "Zebra mussel raises survival of D. villosus under fish predation.",
+          "refs": [
+            "kobak2014.E1",
+            "kobak2014.E2"
+          ]
+        },
+        "beggel2016": {
+          "status": "proxy",
+          "value": "D. villosus makes prey easier to catch for the round goby: a resource gain for the goby, but goby performance itself is not measured.",
+          "refs": [
+            "beggel2016.E1",
+            "beggel2016.E5"
+          ]
+        },
+        "burlakova2014": {
+          "status": "inferred",
+          "value": "Negative, not positive: quagga mussels replace zebra mussels (competition). Assumed from earlier studies, not measured here.",
+          "refs": [
+            "burlakova2014.C2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "name": "Effect shows in the invader's own performance",
+      "definition": "The benefit appears as resource gain, survival, growth, reproduction, abundance or spread of the invader.",
+      "grounding": [
+        {
+          "source": "SVH1999",
+          "where": "Definition: 'increasing the likelihood of survival'"
+        },
+        {
+          "source": "Braga2018",
+          "where": "Fig. 2, branches 2.1.1–2.1.3 and 2.2.1–2.2.2"
+        }
+      ],
+      "cells": {
+        "kobak2014": {
+          "status": "measured",
+          "value": "24-h survival of the invasive amphipod.",
+          "refs": [
+            "kobak2014.O4",
+            "kobak2014.E1"
+          ]
+        },
+        "beggel2016": {
+          "status": "inferred",
+          "value": "Goby range expansion is claimed, not measured.",
+          "refs": [
+            "beggel2016.E5"
+          ]
+        },
+        "burlakova2014": {
+          "status": "absent",
+          "value": "Invader performance is not the response variable.",
+          "refs": [
+            "burlakova2014.H3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C3",
+      "name": "Effect shows as more harm to natives",
+      "definition": "The interaction among invaders increases their impact on native species.",
+      "grounding": [
+        {
+          "source": "SVH1999",
+          "where": "Definition: 'and/or of ecological impact, and possibly the magnitude of impact'"
+        },
+        {
+          "source": "Braga2018",
+          "where": "Fig. 2, branches 2.1.4, 2.2.3, 2.3.4 (impact on natives)"
+        }
+      ],
+      "cells": {
+        "kobak2014": {
+          "status": "absent",
+          "value": "The native amphipod is a comparison group, not an impacted party.",
+          "refs": [
+            "kobak2014.O1"
+          ]
+        },
+        "beggel2016": {
+          "status": "measured",
+          "value": "Native amphipod predation rises about 3× with the invasive amphipod present (with shelter).",
+          "refs": [
+            "beggel2016.E1",
+            "beggel2016.E2"
+          ]
+        },
+        "burlakova2014": {
+          "status": "proxy",
+          "value": "Fouling of native mussels (prevalence, D/U) as a stand-in for impact; lower under quagga.",
+          "refs": [
+            "burlakova2014.O3",
+            "burlakova2014.O4",
+            "burlakova2014.E5"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C4",
+      "name": "Interaction structure",
+      "definition": "One-way (A → B), reciprocal (A ↔ B), or a network of three or more non-natives.",
+      "grounding": [
+        {
+          "source": "SVH1999",
+          "where": "Definition: 'one another's invasion' (implies reciprocity)"
+        },
+        {
+          "source": "Braga2018",
+          "where": "Fig. 2, branches 1.1 (A → B), 1.2 (A ↔ B), 1.3 (multi-species)"
+        }
+      ],
+      "cells": {
+        "kobak2014": {
+          "status": "measured",
+          "value": "One-way: mussel → amphipod. Effect back on the mussel not tested.",
+          "refs": [
+            "kobak2014.H2"
+          ]
+        },
+        "beggel2016": {
+          "status": "proxy",
+          "value": "Amphipod → goby (via the native prey). The goby's effect on D. villosus is not facilitation: it simply eats fewer of them.",
+          "refs": [
+            "beggel2016.H3",
+            "beggel2016.E3"
+          ]
+        },
+        "burlakova2014": {
+          "status": "inferred",
+          "value": "Reciprocal competition between two mussels, assumed from earlier work.",
+          "refs": [
+            "burlakova2014.C2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C5",
+      "name": "Ecological level",
+      "definition": "Individual, population, community or ecosystem. The full meltdown idea is a self-reinforcing process at population or community scale.",
+      "grounding": [
+        {
+          "source": "Braga2018",
+          "where": "Fig. 2, branches 2.1–2.4"
+        },
+        {
+          "source": "Simberloff2006",
+          "where": "Meltdown as amplified impact through community-level positive feedback (as summarised in the IPBES glossary)"
+        },
+        {
+          "source": "IPBES2023",
+          "where": "Glossary entry 'invasional meltdown'"
+        }
+      ],
+      "cells": {
+        "kobak2014": {
+          "status": "measured",
+          "value": "Measured: individual (24-h survival). Claimed: establishment of the invader.",
+          "measured_level": "individual",
+          "claimed_level": "population",
+          "refs": [
+            "kobak2014.O4",
+            "kobak2014.E5"
+          ]
+        },
+        "beggel2016": {
+          "status": "measured",
+          "value": "Measured: individual (3-h predation). Claimed: native extinction and meltdown 'on an ecosystem scale'.",
+          "measured_level": "individual",
+          "claimed_level": "ecosystem",
+          "refs": [
+            "beggel2016.O3",
+            "beggel2016.H1",
+            "beggel2016.E5"
+          ]
+        },
+        "burlakova2014": {
+          "status": "measured",
+          "value": "Measured: population (infestation across 198 sites). Claimed: impact on the native community.",
+          "measured_level": "population",
+          "claimed_level": "community",
+          "refs": [
+            "burlakova2014.O1",
+            "burlakova2014.E4"
+          ]
+        }
+      }
+    }
+  ]
+}

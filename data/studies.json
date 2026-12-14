@@ -1,0 +1,822 @@
+{
+  "hypothesis": "IMH",
+  "dimensions": {
+    "H": {
+      "name": "Hypothesis",
+      "question": "What does the study claim?"
+    },
+    "O": {
+      "name": "Operationalization",
+      "question": "How is it tested? Which variables and measures?"
+    },
+    "C": {
+      "name": "Context",
+      "question": "Which ecological or experimental conditions matter?"
+    },
+    "E": {
+      "name": "Evidence",
+      "question": "Does the evidence support, contradict, or stay neutral?"
+    }
+  },
+  "studies": [
+    {
+      "id": "kobak2014",
+      "short": "Kobak et al. 2014",
+      "title": "Effectiveness of zebra mussels to act as shelters from fish predators differs between native and invasive amphipod prey",
+      "authors": "Kobak J, Jermacz Ł, Płąchocki D",
+      "year": 2014,
+      "journal": "Aquatic Ecology 48:397–408",
+      "doi": "10.1007/s10452-014-9492-1",
+      "pdf": "https://link.springer.com/content/pdf/10.1007/s10452-014-9492-1.pdf",
+      "html": "https://link.springer.com/article/10.1007/s10452-014-9492-1",
+      "license": "CC BY",
+      "pdf_pages": 12,
+      "printed_page_offset": 396,
+      "tagline": "Does a mussel bed hide an invasive amphipod from fish better than a native one?",
+      "badges": [
+        "Lab experiment",
+        "Poland",
+        "Individual level"
+      ],
+      "species": [
+        {
+          "name": "Dreissena polymorpha",
+          "common": "zebra mussel",
+          "status": "non-native",
+          "role": "facilitator"
+        },
+        {
+          "name": "Dikerogammarus villosus",
+          "common": "killer shrimp (amphipod)",
+          "status": "non-native",
+          "role": "beneficiary"
+        },
+        {
+          "name": "Pontogammarus robustoides",
+          "common": "amphipod",
+          "status": "non-native",
+          "role": "comparison"
+        },
+        {
+          "name": "Gammarus fossarum",
+          "common": "amphipod",
+          "status": "native",
+          "role": "comparison"
+        },
+        {
+          "name": "Babka gymnotrachelus",
+          "common": "racer goby",
+          "status": "non-native",
+          "role": "predator"
+        },
+        {
+          "name": "Perccottus glenii",
+          "common": "Amur sleeper",
+          "status": "non-native",
+          "role": "predator"
+        }
+      ],
+      "hoce": {
+        "H": {
+          "summary": "Zebra mussel beds should protect the invasive amphipod D. villosus from fish better than they protect a native amphipod. IMH is framed as invaders from the same region helping each other more than they harm each other.",
+          "items": [
+            {
+              "id": "H1",
+              "label": "How the paper states IMH",
+              "text": "IMH as a balance: positive interactions among invaders outweigh negative ones, especially among species from the same donor region (Ponto-Caspian).",
+              "quote": "positive interactions among invasive species, particularly those originating from the same region, are greater than those of negative associations among them",
+              "loc": {
+                "pdf_page": 2,
+                "section": "Introduction"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "H2",
+              "label": "Testable prediction",
+              "text": "Prediction 1: the mussel-associated invader uses mussel shelter better than the other amphipods, especially the native one.",
+              "quote": "the species known for its associations with dreissenids (D. villosus) would utilize mussel habitats more efficiently than the others, especially native organisms",
+              "loc": {
+                "pdf_page": 3,
+                "section": "Introduction (hypothesis 1)"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "H3",
+              "label": "Open question the study addresses",
+              "text": "Natives also use mussel habitat, so whether zebra mussels drive meltdown is left open.",
+              "quote": "leaving the question on the role of this bivalve in the invasional meltdown phenomenon open",
+              "loc": {
+                "pdf_page": 2,
+                "section": "Introduction"
+              },
+              "review": "ai_draft"
+            }
+          ]
+        },
+        "O": {
+          "summary": "Lab predation trials: 3 amphipods (2 invasive, 1 native) × 5 substrata × 2 invasive fish. Survivors counted after 24 h. Mixed-design ANOVA on numbers eaten.",
+          "items": [
+            {
+              "id": "O1",
+              "label": "Prey species contrast",
+              "text": "Two invasive Ponto-Caspian amphipods (one mussel-associated, one not) and one native amphipod.",
+              "quote": "exposing three gammarid species (two Ponto-Caspian aliens and one native) differing from one another in their level of association with mussel beds",
+              "loc": {
+                "pdf_page": 3,
+                "section": "Introduction (study design)"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "O2",
+              "label": "Treatment: shelter type",
+              "text": "Five substrata in a Petri dish: sand, plants, stones, living mussels, empty mussel valves.",
+              "quote": "one of five substrata: sand, macrophytes, stones, living mussels and empty mussel valves",
+              "loc": {
+                "pdf_page": 1,
+                "section": "Abstract"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "O3",
+              "label": "Predators",
+              "text": "Two fish predators, both non-native in Europe: racer goby (Ponto-Caspian) and Amur sleeper (East Asian). 10 fish per species, each tested on all 15 prey × substratum combinations.",
+              "quote": "We used two species of invasive fish, occurring in Europe since the 20th century",
+              "loc": {
+                "pdf_page": 4,
+                "section": "Materials and methods: Organisms"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "O4",
+              "label": "Response variable",
+              "text": "10 amphipods per trial; survivors counted 24 h after the fish gained access.",
+              "quote": "We removed the dish with substratum and counted gammarids that had survived 24 h later.",
+              "loc": {
+                "pdf_page": 5,
+                "section": "Materials and methods: Experimental set-up"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "O5",
+              "label": "Analysis",
+              "text": "Three-way mixed-design ANOVA (fish between-subjects; amphipod and substratum within-subjects), Greenhouse–Geisser correction, sequential-Bonferroni t tests.",
+              "quote": "Log-transformed counts of gammarids consumed by particular fish individuals constituted a dependent variable.",
+              "loc": {
+                "pdf_page": 6,
+                "section": "Data analysis"
+              },
+              "review": "ai_draft"
+            }
+          ]
+        },
+        "C": {
+          "summary": "Central Poland (Vistula, Włocławek Reservoir). Lab at about 22 °C. All predators and two of three prey are non-native. Mussels gave shelter only: no pseudofaeces (no food pathway).",
+          "items": [
+            {
+              "id": "C1",
+              "label": "Origin of animals",
+              "text": "Animals collected from the Włocławek Dam Reservoir, Vistula River, central Poland; native G. fossarum from a small tributary without zebra mussels.",
+              "quote": "Włocławek Dam Reservoir (the Vistula River, Central Poland",
+              "loc": {
+                "pdf_page": 3,
+                "section": "Materials and methods: Organisms"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "C2",
+              "label": "Shelter only, no food",
+              "text": "Mussels can also feed amphipods via pseudofaeces; here that pathway was absent, so only the shelter effect was tested.",
+              "quote": "we did not observe production of pseudofaeces by mussels in experimental tanks during the tests",
+              "loc": {
+                "pdf_page": 4,
+                "section": "Substrata"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "C3",
+              "label": "Shared evolutionary history",
+              "text": "The racer goby shares a native range with the mussel and both invasive amphipods; the Amur sleeper does not.",
+              "quote": "Although both of them are alien in Europe, the racer goby is sympatric with zebra mussels, D. villosus and P. robustoides",
+              "loc": {
+                "pdf_page": 9,
+                "section": "Discussion"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "C4",
+              "label": "Body size difference",
+              "text": "The native amphipods were smaller (7.4 mm vs about 10 mm), which the authors say reflects natural size differences.",
+              "quote": "They were clearly smaller than the alien species used in our study",
+              "loc": {
+                "pdf_page": 3,
+                "section": "Materials and methods: Organisms"
+              },
+              "review": "ai_draft"
+            }
+          ]
+        },
+        "E": {
+          "summary": "Supports IMH in the survival sense: living mussels raised D. villosus survival. No shelter benefit for the native, and none for the other invasive amphipod.",
+          "verdict_authors": "supports",
+          "items": [
+            {
+              "id": "E1",
+              "label": "Main result",
+              "text": "Fish ate 57% of D. villosus, 82% of P. robustoides and 98% of G. fossarum overall. D. villosus losses were lowest among living mussels (37%) and highest on sand (77%).",
+              "quote": "D. villosus survived best among living zebra mussels (only 37 % of consumed individuals)",
+              "loc": {
+                "pdf_page": 6,
+                "section": "Results",
+                "figure": "Fig. 2"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "E2",
+              "label": "No benefit for the others",
+              "text": "Substrate type made no difference for the native amphipod or for the non-mussel invader.",
+              "quote": "No significant differences among the substrata were found for the other gammarid species",
+              "loc": {
+                "pdf_page": 6,
+                "section": "Results",
+                "table": "Table 1"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "E3",
+              "label": "Statistics",
+              "text": "Amphipod × substratum interaction F = 5.48, P = 0.001; amphipod species F = 75.80, P < 0.001; fish species not significant (P = 0.939).",
+              "quote": "Mixed model ANOVA testing the effect of fish predation on gammarids occupying various substrata",
+              "loc": {
+                "pdf_page": 7,
+                "section": "Results",
+                "table": "Table 1"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "E4",
+              "label": "Living mussels, not shells",
+              "text": "Empty shells did not help; the protection came from living, byssally attached mussel aggregations.",
+              "quote": "empty shells, often regarded to be as good an anti-predator refugium for macroinvertebrates as living mussel beds, did not increase its survival",
+              "loc": {
+                "pdf_page": 8,
+                "section": "Discussion"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "E5",
+              "label": "Authors' link to IMH",
+              "text": "Authors read the result as support for IMH, limited to invaders from the mussel's own region.",
+              "quote": "zebra mussels can affect positively other alien species, particularly those originating from their native Ponto-Caspian region",
+              "loc": {
+                "pdf_page": 10,
+                "section": "Discussion"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "E6",
+              "label": "Native vs invasive",
+              "text": "The native amphipod gained less from mussels than its invasive relative.",
+              "quote": "a native species turned out to be less efficient in utilizing mussel habitats and surviving predation compared to its Ponto-Caspian congener",
+              "loc": {
+                "pdf_page": 10,
+                "section": "Discussion"
+              },
+              "review": "ai_draft"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "beggel2016",
+      "short": "Beggel et al. 2016",
+      "title": "Synergistic impacts by an invasive amphipod and an invasive fish explain native gammarid extinction",
+      "authors": "Beggel S, Brandner J, Cerwenka AF, Geist J",
+      "year": 2016,
+      "journal": "BMC Ecology 16:32",
+      "doi": "10.1186/s12898-016-0088-6",
+      "pdf": "https://link.springer.com/content/pdf/10.1186/s12898-016-0088-6.pdf",
+      "html": "https://bmcecol.biomedcentral.com/articles/10.1186/s12898-016-0088-6",
+      "license": "CC BY 4.0",
+      "pdf_pages": 13,
+      "printed_page_offset": 0,
+      "tagline": "Does an invasive amphipod make a native amphipod easier prey for an invasive fish?",
+      "badges": [
+        "Lab experiment",
+        "Germany",
+        "Individual level"
+      ],
+      "species": [
+        {
+          "name": "Dikerogammarus villosus",
+          "common": "killer shrimp (amphipod)",
+          "status": "non-native",
+          "role": "amplifier"
+        },
+        {
+          "name": "Neogobius melanostomus",
+          "common": "round goby",
+          "status": "non-native",
+          "role": "predator / beneficiary"
+        },
+        {
+          "name": "Gammarus pulex",
+          "common": "amphipod",
+          "status": "native",
+          "role": "impacted"
+        }
+      ],
+      "hoce": {
+        "H": {
+          "summary": "IMH as synergistic impact: together, an invasive amphipod and an invasive fish harm a native amphipod more than either does alone.",
+          "items": [
+            {
+              "id": "H1",
+              "label": "How the paper states IMH",
+              "text": "IMH is invoked for combined effects of several invaders, explicitly at ecosystem scale.",
+              "quote": "the term “invasional meltdown” has been proposed for such interaction on an ecosystem scale",
+              "loc": {
+                "pdf_page": 2,
+                "section": "Background"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "H2",
+              "label": "Why it matters",
+              "text": "Synergy between invaders could speed up loss of native species.",
+              "quote": "synergistic effects of multiple invasive species can potentially accelerate biodiversity loss",
+              "loc": {
+                "pdf_page": 2,
+                "section": "Background"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "H3",
+              "label": "Testable prediction",
+              "text": "Prediction (ii): the invasive amphipod raises the native's predation risk through interference competition.",
+              "quote": "D. villosus can increase the relative predation risk of G. pulex by interference competition",
+              "loc": {
+                "pdf_page": 2,
+                "section": "Background (hypotheses)"
+              },
+              "review": "ai_draft"
+            }
+          ]
+        },
+        "O": {
+          "summary": "Lab aquaria, 3-h trials: one round goby with 40 amphipods (native alone, invasive alone, or 20 + 20 mixed), with or without pebble shelter. % eaten, Manly's selectivity α, swimming counts.",
+          "items": [
+            {
+              "id": "O1",
+              "label": "Single vs mixed prey",
+              "text": "The key contrast: the native amphipod alone vs together with the invasive amphipod.",
+              "quote": "Aquaria were stocked with 40 individuals of the same amphipod species (single species trial) or 20 each from both species (mixed species trial).",
+              "loc": {
+                "pdf_page": 3,
+                "section": "Methods: Predation experiments"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "O2",
+              "label": "Shelter treatment",
+              "text": "Pebble substratum present or absent.",
+              "quote": "Each aquarium was filled with 1.5 L of pebbles (16–32 mm) as substratum",
+              "loc": {
+                "pdf_page": 3,
+                "section": "Methods: Test conditions"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "O3",
+              "label": "Duration",
+              "text": "Short trials so prey in fish guts could still be identified; controls without fish showed under 2% mortality (no amphipod–amphipod predation within 3 h).",
+              "quote": "Test duration of each trial was 3 h.",
+              "loc": {
+                "pdf_page": 4,
+                "section": "Methods: Predation experiments"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "O4",
+              "label": "Preference measure",
+              "text": "Prey preference tested with Manly's α against 0.5 (no preference), Wilcoxon one-sample test.",
+              "quote": "Selectivity of goby predation was evaluated using Manly's selectivity index α",
+              "loc": {
+                "pdf_page": 4,
+                "section": "Data analysis"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "O5",
+              "label": "Behaviour measure",
+              "text": "Free-swimming amphipods counted once per minute before and after adding a goby (5 replicates per species).",
+              "quote": "A single trial consisted of 15 min without plus 15 min with a single N. melanostomus present in the aquarium.",
+              "loc": {
+                "pdf_page": 4,
+                "section": "Methods: Amphipod swimming behaviour"
+              },
+              "review": "ai_draft"
+            }
+          ]
+        },
+        "C": {
+          "summary": "Upper Danube, Germany: D. villosus since 1992, round goby since 2004; the native G. pulex has vanished from the main channel. Natives taken from an uninvaded tributary (naive). Lab at 12.3 °C.",
+          "items": [
+            {
+              "id": "C1",
+              "label": "Invasion history",
+              "text": "The goby arrived about a decade after the invasive amphipod.",
+              "quote": "the round goby Neogobius melanostomus (Pallas 1814) arrived in the German section of the Danube River in 2004",
+              "loc": {
+                "pdf_page": 2,
+                "section": "Background"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "C2",
+              "label": "Field pattern being explained",
+              "text": "Native amphipods were no longer found in recent Danube surveys.",
+              "quote": "Extensive samplings during the years 2010 to 2011 [7, 8] were no longer able to detect the formerly abundant native amphipod species",
+              "loc": {
+                "pdf_page": 2,
+                "section": "Background"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "C3",
+              "label": "Naive natives",
+              "text": "Native amphipods came from a headwater stream and had never met the invaders.",
+              "quote": "were completely “naïve” to the other test species",
+              "loc": {
+                "pdf_page": 3,
+                "section": "Methods: Test species"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "C4",
+              "label": "Habitat structure",
+              "text": "Uniform man-made banks (rip-rap) may force species into contact, which the authors link to stronger effects.",
+              "quote": "Technolithal and other monotonic structures within these waterbodies can thus force the respective species towards direct interaction",
+              "loc": {
+                "pdf_page": 10,
+                "section": "Discussion"
+              },
+              "review": "ai_draft"
+            }
+          ]
+        },
+        "E": {
+          "summary": "Supports IMH in the impact sense: with shelter present, gobies ate about 3× more native amphipods when the invasive amphipod was there. Range expansion and extinction are inferred, not measured.",
+          "verdict_authors": "supports",
+          "items": [
+            {
+              "id": "E1",
+              "label": "Main result",
+              "text": "With pebble shelter: 8.6% of natives eaten when alone vs 27.3% when mixed with D. villosus (F(1,69) = 22.05, p < 0.001).",
+              "quote": "27.3 ± 18.2 percent of G. pulex when held together with D. villosus",
+              "loc": {
+                "pdf_page": 6,
+                "section": "Results",
+                "figure": "Fig. 2"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "E2",
+              "label": "Only with shelter",
+              "text": "Without substratum the single vs mixed difference was not significant (37% vs 58.2%).",
+              "quote": "without substratum, no statistically significant difference was evident between single and mixed trials",
+              "loc": {
+                "pdf_page": 6,
+                "section": "Results",
+                "table": "Table 3"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "E3",
+              "label": "Goby prefers the native",
+              "text": "Manly's α about 0.8 for G. pulex (0.5 = no preference). The native was 3–4× more active in open water.",
+              "quote": "Selectivity analyses using Manly's alpha confirmed a clear preference for G. pulex as prey item in mixed species trials",
+              "loc": {
+                "pdf_page": 8,
+                "section": "Results",
+                "figure": "Fig. 4"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "E4",
+              "label": "Authors' synergy claim",
+              "text": "Authors conclude that the combined effect exceeds the separate effects.",
+              "quote": "a synergistic impact of invasive species with distinct foraging strategies can be greater than the independent effects of the single species",
+              "loc": {
+                "pdf_page": 11,
+                "section": "Discussion"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "E5",
+              "label": "Inference beyond the data",
+              "text": "Range expansion of the goby was not measured; this is an extrapolation from 3-h trials.",
+              "quote": "Previous invasions of D. villosus thus likely facilitate the rapid range expansion of N. melanostomus",
+              "loc": {
+                "pdf_page": 11,
+                "section": "Conclusions"
+              },
+              "review": "ai_draft"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "burlakova2014",
+      "short": "Burlakova et al. 2014",
+      "title": "Competitive replacement of invasive congeners may relax impact on native species: interactions among zebra, quagga, and native unionid mussels",
+      "authors": "Burlakova LE, Tulumello BL, Karatayev AY, Krebs RA, Schloesser DW, Paterson WL, Griffith TA, Scott MW, Crail T, Zanatta DT",
+      "year": 2014,
+      "journal": "PLoS ONE 9(12): e114926",
+      "doi": "10.1371/journal.pone.0114926",
+      "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0114926&type=printable",
+      "html": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0114926",
+      "license": "CC0",
+      "pdf_pages": 20,
+      "printed_page_offset": 0,
+      "tagline": "When one invasive mussel replaces another, do native mussels suffer more or less?",
+      "badges": [
+        "Field survey",
+        "USA / Canada",
+        "Population level"
+      ],
+      "species": [
+        {
+          "name": "Dreissena polymorpha",
+          "common": "zebra mussel",
+          "status": "non-native",
+          "role": "competitor (being replaced)"
+        },
+        {
+          "name": "Dreissena rostriformis bugensis",
+          "common": "quagga mussel",
+          "status": "non-native",
+          "role": "competitor (replacing)"
+        },
+        {
+          "name": "Unionidae (26 species)",
+          "common": "native freshwater mussels",
+          "status": "native",
+          "role": "impacted"
+        }
+      ],
+      "hoce": {
+        "H": {
+          "summary": "IMH as superadditive impact: do two invaders together harm natives more (meltdown) or less (interference)? Tested with zebra vs quagga mussels fouling native mussels.",
+          "items": [
+            {
+              "id": "H1",
+              "label": "How the paper states IMH",
+              "text": "Positive interactions among invaders raise survival and therefore impact.",
+              "quote": "Positive interactions among invaders that may enhance their probability of survival and thus cause a greater impact on the recipient community",
+              "loc": {
+                "pdf_page": 2,
+                "section": "Introduction"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "H2",
+              "label": "The counter-idea",
+              "text": "Invasional interference: invaders harming each other, which reduces overall impact.",
+              "quote": "the opposite phenomenon when two invaders impact each other negatively",
+              "loc": {
+                "pdf_page": 2,
+                "section": "Introduction"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "H3",
+              "label": "Stated hypotheses",
+              "text": "The paper's own hypotheses are about infestation, not IMH directly: (1) the two mussels differ in how much they foul natives; (2) native species differ in resistance.",
+              "quote": "(1) dreissenid species differ in their intensity of unionid infestation",
+              "loc": {
+                "pdf_page": 3,
+                "section": "Introduction (hypotheses)"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "H4",
+              "label": "Where IMH enters",
+              "text": "IMH appears as one of three possible outcomes of multiple invasions.",
+              "quote": "additive, superadditive (“invasional meltdown”), or subadditive (“invasional interference”)",
+              "loc": {
+                "pdf_page": 14,
+                "section": "Conclusions"
+              },
+              "review": "ai_draft"
+            }
+          ]
+        },
+        "O": {
+          "summary": "Field survey 2011–2012: over 4000 native mussels at 198 sites. Infestation prevalence and Dreissena/unionid weight ratio (D/U) compared between zebra- and quagga-dominated waters, and with early-1990s data.",
+          "items": [
+            {
+              "id": "O1",
+              "label": "Scale",
+              "text": "4329 unionids of 26 species, lakes Erie, Ontario, St. Clair, Detroit River and three inland Michigan lakes.",
+              "quote": "we collected infestation data for over 4000 unionids from 26 species at 198 nearshore sites",
+              "loc": {
+                "pdf_page": 1,
+                "section": "Abstract"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "O2",
+              "label": "Standard effort",
+              "text": "Each site 0.5 ha, searched by wading, snorkel or SCUBA.",
+              "quote": "two person hours of search time was spent per each 0.5 ha site",
+              "loc": {
+                "pdf_page": 4,
+                "section": "Materials and methods: Study area"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "O3",
+              "label": "Impact proxy 1: prevalence",
+              "text": "Share of native mussels carrying live dreissenids (also past infestation from byssal threads).",
+              "quote": "Infestation levels were assessed as the proportion of unionids (1) with live dreissenids on their shells (prevalence of infestation)",
+              "loc": {
+                "pdf_page": 6,
+                "section": "Data analysis"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "O4",
+              "label": "Impact proxy 2: intensity",
+              "text": "Weight of attached dreissenids relative to the host (D/U); a ratio near 1 is near the reported lethal threshold.",
+              "quote": "calculated the ratio of the Dreissena spp. wet weight from the host unionid weight (D/U)",
+              "loc": {
+                "pdf_page": 6,
+                "section": "Data analysis"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "O5",
+              "label": "Comparison design",
+              "text": "Zebra-dominated vs quagga-dominated waterbodies (space for time), plus 1990–1993 data when zebra mussels dominated.",
+              "quote": "1990–1993 data from western Lake Erie (at that time dominated by the zebra mussel)",
+              "loc": {
+                "pdf_page": 7,
+                "section": "Data analysis"
+              },
+              "review": "ai_draft"
+            }
+          ]
+        },
+        "C": {
+          "summary": "Lower Great Lakes and inland Michigan lakes, about 25 years after invasion. The zebra → quagga replacement comes from earlier studies and is not measured here; overall densities also fell over time.",
+          "items": [
+            {
+              "id": "C1",
+              "label": "Replacement setting",
+              "text": "Lakes Erie and Ontario switched from zebra to quagga dominance; St. Clair and inland lakes stayed zebra-dominated (Table 1).",
+              "quote": "The lower Great Lakes, initially dominated by zebra mussels, have become dominated by quagga mussels since early 2000s",
+              "loc": {
+                "pdf_page": 3,
+                "section": "Introduction",
+                "table": "Table 1"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "C2",
+              "label": "Competition is assumed, not measured",
+              "text": "The negative invader–invader interaction is taken from earlier studies.",
+              "quote": "In many waterbodies where both zebra and quagga mussels co-occur, quagga mussels eventually outcompete zebra mussels",
+              "loc": {
+                "pdf_page": 12,
+                "section": "Discussion"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "C3",
+              "label": "Confound: falling densities",
+              "text": "Total dreissenid density also declined, so time and species identity partly overlap.",
+              "quote": "We note that the overall dreissenid densities in these waterbodies have likely declined over the past decade",
+              "loc": {
+                "pdf_page": 12,
+                "section": "Discussion"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "C4",
+              "label": "Survivor bias",
+              "text": "Only natives that survived the first invasion wave were available to sample.",
+              "quote": "we tested these hypotheses on the species that have largely survived the Dreissena invasion",
+              "loc": {
+                "pdf_page": 14,
+                "section": "Discussion"
+              },
+              "review": "ai_draft"
+            }
+          ]
+        },
+        "E": {
+          "summary": "Questions IMH in the impact sense: where quagga replaced zebra, native mussels carried about 10× less dreissenid weight. Impact is inferred from infestation; replacement is inferred, not measured.",
+          "verdict_authors": "questions",
+          "items": [
+            {
+              "id": "E1",
+              "label": "Main result",
+              "text": "All four infestation measures differed between zebra- and quagga-dominated waters (p from 0.047 to 0.00001).",
+              "quote": "The differences between zebra mussel- and quagga mussel-dominated waterbodies were significant for all infestation parameters",
+              "loc": {
+                "pdf_page": 8,
+                "section": "Results",
+                "figure": "Fig. 2"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "E2",
+              "label": "Size of the effect",
+              "text": "D/U about 1 in zebra-dominated waters vs under 0.1 in quagga-dominated lakes.",
+              "quote": "The average D/U ratio in zebra mussel dominated waterbodies was an order of magnitude higher than in quagga mussel-dominated lakes",
+              "loc": {
+                "pdf_page": 8,
+                "section": "Results",
+                "table": "Table 1"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "E3",
+              "label": "Invader identity beats native traits",
+              "text": "Which dreissenid dominates mattered more than native species, tribe or life strategy (two-way ANOSIM).",
+              "quote": "the effects of dreissenid species were much more important than species-specific differences in unionids",
+              "loc": {
+                "pdf_page": 11,
+                "section": "Results"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "E4",
+              "label": "Authors' interpretation",
+              "text": "Authors attribute lower infestation mainly to the replacement.",
+              "quote": "replacement of zebra mussels by quagga mussels in the lower Great Lakes is likely the most important driver for the current lower unionid infestation rates",
+              "loc": {
+                "pdf_page": 12,
+                "section": "Discussion"
+              },
+              "review": "ai_draft"
+            },
+            {
+              "id": "E5",
+              "label": "Authors' own caveat",
+              "text": "Infestation is only part of impact, so the size of the impact change is open.",
+              "quote": "as infestation accounts for a large part, but not all of the impact [22], the magnitude of such effects remains to be evaluated",
+              "loc": {
+                "pdf_page": 14,
+                "section": "Conclusions"
+              },
+              "review": "ai_draft"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "SVH1999": {
+    "cite": "Simberloff D, Von Holle B (1999) Positive interactions of nonindigenous species: invasional meltdown? Biological Invasions 1:21–32.",
+    "doi": "10.1023/A:1010086329619"
+  },
+  "Simberloff2006": {
+    "cite": "Simberloff D (2006) Invasional meltdown 6 years later: important phenomenon, unfortunate metaphor, or both? Ecology Letters 9:912–919.",
+    "doi": "10.1111/j.1461-0248.2006.00939.x"
+  },
+  "Braga2018": {
+    "cite": "Braga RR, Gómez-Aparicio L, Heger T, Vitule JRS, Jeschke JM (2018) Structuring evidence for invasional meltdown: broad support but with biases and gaps. Biological Invasions 20:923–936.",
+    "doi": "10.1007/s10530-017-1582-2"
+  },
+  "JeschkeHeger2018": {
+    "cite": "Jeschke JM, Heger T (eds) (2018) Invasion Biology: Hypotheses and Evidence. CABI, Wallingford.",
+    "url": "https://hi-knowledge.org/invasion-biology/"
+  },
+  "HiK": {
+    "cite": "Hi Knowledge: Invasion biology hypothesis network (v2020) and expert-annotated workbook Hi-K_Invasional_meltdown.xlsx.",
+    "url": "https://v2020.hi-knowledge.org/invasion-biology/"
+  },
+  "IPBES2023": {
+    "cite": "IPBES glossary entry 'invasional meltdown' (Invasive alien species assessment), citing Simberloff 2006.",
+    "url": "https://ipbes.net/ru/taxonomy/term/28667"
+  },
+  "RicciardiSimberloff2025": {
+    "cite": "Ricciardi A, Simberloff D (2025) Revisiting invasional meltdown: mechanisms and consequences of positive non-native species interactions. Biological Invasions 27:183.",
+    "doi": "10.1007/s10530-025-03625-1"
+  }
+}

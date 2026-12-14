@@ -1,0 +1,43 @@
+{
+  "id": "IMH",
+  "name": "Invasional meltdown hypothesis",
+  "hik_definition": {
+    "text": "The presence of non-native species in an ecosystem facilitates invasion by additional species, increasing their likelihood of survival or ecological impact.",
+    "source": "HiK",
+    "where": "Hypothesis description, node IM, Hi Knowledge invasion biology network (Biology_v1.json)"
+  },
+  "original_definition": {
+    "quote": "the process by which a group of nonindigenous species facilitate one another's invasion in various ways, increasing the likelihood of survival and/or of ecological impact",
+    "source": "SVH1999",
+    "where": "Coined in Simberloff & Von Holle 1999; wording as quoted in Braga et al. 2018, Introduction"
+  },
+  "plain_language": "Invaders can help each other. If one non-native species makes it easier for another to survive, spread or cause harm, invasions can snowball instead of being blocked.",
+  "hierarchy": {
+    "source": "Braga2018",
+    "where": "Fig. 2 (hierarchy of hypotheses) and Methods",
+    "branches": [
+      {"id": "1", "name": "Type of interaction", "children": [
+        {"id": "1.1", "name": "A → B", "note": "One non-native affects another; no detected effect back (+/0)."},
+        {"id": "1.2", "name": "A ↔ B", "note": "Both non-natives affect each other (reciprocal)."},
+        {"id": "1.3", "name": "Multi-species", "note": "Three or more non-natives interact."}
+      ]},
+      {"id": "2", "name": "Ecological level", "children": [
+        {"id": "2.1", "name": "Individual", "note": "Resource; survival, growth or reproduction; dispersal; impact on native individuals."},
+        {"id": "2.2", "name": "Population", "note": "Abundance, density or biomass; population dispersal; impact on native population."},
+        {"id": "2.3", "name": "Community", "note": "Composition; richness; diversity; impact on native community."},
+        {"id": "2.4", "name": "Ecosystem", "note": "Not subdivided."}
+      ]}
+    ],
+    "excel_notation_note": "The workbook writes interaction types as 'A - B', 'A = B' and 'Multi species interaction'. We read 'A - B' as Braga et al.'s A → B and 'A = B' as A ↔ B (the arrow symbols do not survive in the spreadsheet). This mapping is our interpretation."
+  },
+  "workbook": {
+    "file": "Hi-K_Invasional_meltdown.xlsx",
+    "url": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Invasional_meltdown.xlsx",
+    "sheet": "Relevant papers",
+    "accessed": "2026-12-14",
+    "counts_all": {"Supported": 132, "Questioned": 52, "Undecided": 24, "total": 208},
+    "counts_freshwater": {"Supported": 24, "Questioned": 18, "Undecided": 5, "total": 47},
+    "freshwater_note": "47 rows with 'Freshwater' in the habitat column (46 'Freshwater' + 1 'Terrestrial/Freshwater').",
+    "network_node_counts_note": "The website's network node for IMH reports 133 / 25 / 50, slightly different from the workbook rows counted here. We use the workbook."
+  }
+}

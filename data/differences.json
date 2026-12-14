@@ -1,0 +1,133 @@
+{
+  "rule": {
+    "meaning": "The studies put the hypothesis on different criteria (C1 to C4): they disagree on what would count as a meltdown.",
+    "measurement": "The studies target the same criteria but observe them differently: other variables, designs, durations or ecological level (C5).",
+    "context": "Same criteria and comparable measures, but different species, places or conditions."
+  },
+  "differences": [
+    {
+      "id": "D1",
+      "type": "meaning",
+      "studies": [
+        "kobak2014",
+        "beggel2016"
+      ],
+      "criteria": [
+        "C2",
+        "C3"
+      ],
+      "title": "Same amphipod, two different meanings of meltdown",
+      "one_line": "Kobak asks whether an invader helps another invader survive; Beggel asks whether two invaders together harm a native more.",
+      "why": "Kobak places IMH on C2 (invader performance); Beggel places it on C3 (impact on natives). Different criteria, so this is a difference in meaning. D. villosus is the beneficiary in one study and the amplifier in the other.",
+      "refs": [
+        "kobak2014.H2",
+        "kobak2014.O4",
+        "beggel2016.H3",
+        "beggel2016.E1"
+      ]
+    },
+    {
+      "id": "D2",
+      "type": "meaning",
+      "studies": [
+        "kobak2014",
+        "burlakova2014"
+      ],
+      "criteria": [
+        "C1",
+        "C3"
+      ],
+      "title": "Facilitation vs net impact",
+      "one_line": "Kobak tests a positive link between two invaders; Burlakova tests whether two related invaders add up to more or less harm to natives.",
+      "why": "Kobak tests C1 + C2 (a positive link and the invader's survival); Burlakova tests C3 and expects a negative link between the invaders. For Burlakova, 'meltdown' is one end of a scale (superadditive) with 'interference' at the other end.",
+      "refs": [
+        "kobak2014.H1",
+        "burlakova2014.H2",
+        "burlakova2014.H4"
+      ]
+    },
+    {
+      "id": "D3",
+      "type": "measurement",
+      "studies": [
+        "beggel2016",
+        "burlakova2014"
+      ],
+      "criteria": [
+        "C3",
+        "C5"
+      ],
+      "title": "Same question, opposite answers: different yardsticks",
+      "one_line": "Both ask if combined invaders raise harm to natives. Beggel measures 3-h predation in aquaria; Burlakova measures fouling of native mussels across 198 field sites.",
+      "why": "Both target C3, so the meaning is shared. They differ in variable (% eaten vs prevalence and D/U), design (experiment vs survey) and level (individual vs population, C5). The opposite verdicts are not a dispute about what IMH means.",
+      "refs": [
+        "beggel2016.O1",
+        "beggel2016.E1",
+        "burlakova2014.O3",
+        "burlakova2014.O4",
+        "burlakova2014.E1"
+      ]
+    },
+    {
+      "id": "D4",
+      "type": "context",
+      "studies": [
+        "beggel2016",
+        "burlakova2014"
+      ],
+      "criteria": [
+        "C1",
+        "C4"
+      ],
+      "title": "Why the answers flip: who the invaders are",
+      "one_line": "Beggel's invaders are a predator and a prey-competitor that occupy different niches; Burlakova's are two near-identical mussels competing for the same space.",
+      "why": "Same criterion (C3) and a comparable question, but the species pairs differ. Complementary invaders can add up; congeners that replace each other can cancel out. This is context, which the H-O-C-E 'C' row records.",
+      "refs": [
+        "beggel2016.C1",
+        "beggel2016.E3",
+        "burlakova2014.C1",
+        "burlakova2014.C2"
+      ]
+    },
+    {
+      "id": "D5",
+      "type": "context",
+      "studies": [
+        "kobak2014",
+        "beggel2016"
+      ],
+      "criteria": [
+        "C1"
+      ],
+      "title": "Shelter decides the outcome in both",
+      "one_line": "In Kobak, living mussel beds shield D. villosus from gobies; in Beggel, the effect on natives appears only when pebble shelter is present.",
+      "why": "Habitat structure is a shared moderator, not a disagreement. Both results depend on what shelter exists, so field conditions (bank type, mussel cover) matter for any generalisation.",
+      "refs": [
+        "kobak2014.E1",
+        "kobak2014.E4",
+        "beggel2016.E2",
+        "beggel2016.C4"
+      ]
+    },
+    {
+      "id": "D6",
+      "type": "measurement",
+      "studies": [
+        "kobak2014",
+        "beggel2016",
+        "burlakova2014"
+      ],
+      "criteria": [
+        "C5"
+      ],
+      "title": "Every study measures lower than it concludes",
+      "one_line": "24-h survival → establishment; 3-h predation → extinction and ecosystem meltdown; fouling rates → community impact.",
+      "why": "All three measure at one ecological level and conclude at a higher one (C5). This is a measurement gap, and it is the main reason none of them alone tests the full, self-reinforcing meltdown idea.",
+      "refs": [
+        "kobak2014.E5",
+        "beggel2016.E5",
+        "burlakova2014.E5"
+      ]
+    }
+  ]
+}

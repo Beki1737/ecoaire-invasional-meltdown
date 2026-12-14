@@ -1,0 +1,11 @@
+{
+  "checked_on": "2026-12-14",
+  "method": "Each quote and its PDF page were compared with the text that pdf.js extracts from the publisher's open-access PDF. Both sides lowercased; accents, spaces, punctuation and line-break hyphens removed before matching.",
+  "tool": "scripts/verify_quotes.mjs (pdfjs-dist 4.4.168)",
+  "results": {
+    "kobak2014": {"checked": 18, "found_on_stated_page": 18},
+    "beggel2016": {"checked": 17, "found_on_stated_page": 17},
+    "burlakova2014": {"checked": 18, "found_on_stated_page": 18}
+  },
+  "total": {"checked": 53, "found_on_stated_page": 53}
+}
