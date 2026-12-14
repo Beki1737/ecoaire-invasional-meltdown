@@ -22,7 +22,7 @@ Built by Becky Firomssa Gudeta for the EcoAIRE candidate screening task (TIB, Re
 |---|---|
 | **Compare** (opens first) | A 4 × 3 grid: Hypothesis, Operationalization, Context, Evidence for each study. Click a cell to open its sources: quote, page, section, figure or table, and a button that opens the PDF on that page. Every cell and every quote has its own link (for example `#compare/kobak2014/E/E4`). |
 | **Meaning vs measurement** | Five criteria (C1 to C5) × three studies, showing what each study actually tests. Below it, six labelled differences. Hover a difference to highlight the criteria it rests on. |
-| **Evidence** | Our verdict and coding next to the Hi Knowledge expert row, the points where we code differently and why, plus the freshwater evidence base for IMH. |
+| **Evidence** | Our verdict and coding next to the Hi Knowledge expert row, the points where I  code differently and why, plus the freshwater evidence base for IMH. |
 | **Start** | The hypothesis in plain words, the original definition, the species network and where the studies sit in the Hi Knowledge hierarchy. |
 
 **Download JSON-LD** (top right) exports every extracted field, quote and assessment as linked data, one node per statement, ready to map onto ORKG-style comparisons.
@@ -38,11 +38,11 @@ Built by Becky Firomssa Gudeta for the EcoAIRE candidate screening task (TIB, Re
 
 | | Study | Design | Hi Knowledge row | Expert label |
 |---|---|---|---|---|
-| 1 | Kobak J, Jermacz Ł, Płąchocki D (2014) Effectiveness of zebra mussels to act as shelters from fish predators differs between native and invasive amphipod prey. *Aquatic Ecology* 48:397–408. [doi:10.1007/s10452-014-9492-1](https://doi.org/10.1007/s10452-014-9492-1) (CC BY) | Lab experiment, Poland | 154 | Supported |
-| 2 | Beggel S, Brandner J, Cerwenka AF, Geist J (2016) Synergistic impacts by an invasive amphipod and an invasive fish explain native gammarid extinction. *BMC Ecology* 16:32. [doi:10.1186/s12898-016-0088-6](https://doi.org/10.1186/s12898-016-0088-6) (CC BY 4.0) | Lab experiment, Germany | 207 | Supported |
+| 1 | Kobak J, Jermacz Ł, Płąchocki D (2014) Effectiveness of zebra mussels to act as shelters from fish predators differs betI en native and invasive amphipod prey. *Aquatic Ecology* 48:397–408. [doi:10.1007/s10452-014-9492-1](https://doi.org/10.1007/s10452-014-9492-1) (CC BY) | Lab experiment, Poland | 154 | Supported |
+| 2 | Beggel S, Brandner J, CerI nka AF, Geist J (2016) Synergistic impacts by an invasive amphipod and an invasive fish explain native gammarid extinction. *BMC Ecology* 16:32. [doi:10.1186/s12898-016-0088-6](https://doi.org/10.1186/s12898-016-0088-6) (CC BY 4.0) | Lab experiment, Germany | 207 | Supported |
 | 3 | Burlakova LE, Tulumello BL, Karatayev AY, et al. (2014) Competitive replacement of invasive congeners may relax impact on native species: interactions among zebra, quagga, and native unionid mussels. *PLoS ONE* 9(12):e114926. [doi:10.1371/journal.pone.0114926](https://doi.org/10.1371/journal.pone.0114926) (CC0) | Field survey, Great Lakes | 156 | Questioned |
 
-Why these three: all are coded in the expert workbook, all are freshwater, all are open access, and they are linked through one Ponto-Caspian invader network (zebra mussel, killer shrimp, round goby, quagga mussel). That keeps the biology similar, so differences between the studies come mostly from how they read and test the hypothesis.
+Why these three: all are coded in the expert workbook, all are freshwater, all are open access, and they are linked through one Ponto-Caspian invader network (zebra mussel, killer shrimp, round goby, quagga mussel). That keeps the biology similar, so differences betI en the studies come mostly from how they read and test the hypothesis.
 
 **Background sources for the criteria:** Simberloff & Von Holle 1999 ([doi:10.1023/A:1010086329619](https://doi.org/10.1023/A:1010086329619)); Simberloff 2006 ([doi:10.1111/j.1461-0248.2006.00939.x](https://doi.org/10.1111/j.1461-0248.2006.00939.x)); Braga et al. 2018 ([doi:10.1007/s10530-017-1582-2](https://doi.org/10.1007/s10530-017-1582-2)); Jeschke & Heger 2018, *Invasion Biology: Hypotheses and Evidence*, CABI; [Hi Knowledge](https://hi-knowledge.org/invasion-biology/).
 
@@ -56,7 +56,7 @@ Why these three: all are coded in the expert workbook, all are freshwater, all a
 
 | | Criterion | Grounded in |
 |---|---|---|
-| C1 | Invaders help invaders (positive effect between non-natives) | Simberloff & Von Holle 1999; Braga et al. 2018 support rule |
+| C1 | Invaders help invaders (positive effect betI en non-natives) | Simberloff & Von Holle 1999; Braga et al. 2018 support rule |
 | C2 | The effect shows in the invader's own performance | Simberloff & Von Holle 1999 ("likelihood of survival"); Braga et al. 2018 Fig. 2, branches 2.1.1–2.2.2 |
 | C3 | The effect shows as more harm to natives | Simberloff & Von Holle 1999 ("ecological impact"); Braga et al. 2018, impact branches |
 | C4 | Interaction structure (A → B, A ↔ B, multi-species) | Braga et al. 2018 Fig. 2, branches 1.1–1.3 |
@@ -74,9 +74,9 @@ For every study, every criterion is marked *measured*, *proxy*, *inferred only* 
 **6. Check.** Two automatic checks plus a human one:
 - `scripts/validate.mjs` (runs on every push, see badge) fails if any item lacks a quote or page, if a quote is longer than 25 words, if a page is outside the PDF, if a criterion lacks a literature source, or if any reference does not resolve.
 - `scripts/verify_quotes.mjs` downloads the three PDFs and confirms each quote appears on the page it cites. Result on 14 Dec 2026: **53 of 53 found on the stated page** (`data/quote_check.json`).
-- Every field carries a `review` status (`ai_draft`, `verified`, `corrected`). The Evidence view shows the live count. `node scripts/validate.mjs --final` refuses to pass while any draft is unreviewed.
+- Every field carries a `review` status (`ai_draft`, `verified`, `corrected`). The Evidence view shows the live count. `node scripts/validate.mjs --final` refuses to pass while any draft is unrevieI d.
 
-**Limits.** Three papers cannot test IMH as a whole. All three measure at a lower ecological level than they conclude (the measured-vs-claimed ladder in the app). The criteria and the meaning/measurement/context rule are my operational choices, grounded in the sources above but open to debate.
+**Limits.** Three papers cannot test IMH as a whole. All three measure at a loI r ecological level than they conclude (the measured-vs-claimed ladder in the app). The criteria and the meaning/measurement/context rule are my operational choices, grounded in the sources above but open to debate.
 
 ## How this scales
 
@@ -90,7 +90,7 @@ The same pipeline would run over all 208 IMH tests in the workbook: (1) a fixed 
 
 ```
 index.html              the app (plain HTML/CSS/JS, no build step)
-assets/app.js           rendering, routing, source drawer, JSON-LD export
+assets/app.js           rendering, routing, source draI r, JSON-LD export
 assets/style.css        layout, light and dark themes, phone layout
 data/studies.json       H-O-C-E items per study: paraphrase, quote, page, section, figure/table, review status
 data/criteria.json      C1–C5 with literature grounding and per-study status
