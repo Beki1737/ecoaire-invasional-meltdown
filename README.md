@@ -89,8 +89,6 @@ The same pipeline would run over all 208 IMH tests in the workbook: (1) a fixed 
 
 ## Use of AI tools (disclosure)
 
-## Use of AI tools (disclosure)
-
 - Claude (Anthropic) helped me write the application code, styles, and parts of this README. I chose the hypothesis and the three papers, defined the criteria and classification rule and read all three papers.
 
 ## Repository layout
