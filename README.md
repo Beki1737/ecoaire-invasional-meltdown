@@ -31,9 +31,11 @@ Built by Becky Firomssa Gudeta for the EcoAIRE candidate screening task (TIB, Re
 <img src="docs/screenshots/meaning-vs-measurement.png" width="68%" alt="Meaning vs measurement view">
 <img src="docs/screenshots/mobile.png" width="28%" alt="Phone layout">
 </p>
+
 ![Sources drawer: each claim with its quote, page, section and a link into the PDF](docs/screenshots/sources-drawer.png)
 
 ![Evidence view: my coding beside the Hi Knowledge expert row](docs/screenshots/evidence.png)
+
 
 ## The hypothesis and the three papers
 
