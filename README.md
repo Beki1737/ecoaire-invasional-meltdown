@@ -89,8 +89,9 @@ The same pipeline would run over all 208 IMH tests in the workbook: (1) a fixed 
 
 ## Use of AI tools (disclosure)
 
-- Claude (Anthropic) helped me search the literature, draft the H-O-C-E fields, extract page text from the PDFs, and write the code, styles and this README. I made the final choice of hypothesis and papers, set the criteria and the classification rule, read all three papers, and checked every field against the source PDF.
-- **AI-correction log:** 0 of 53 drafted fields needed correction after my check. All 53 are marked `verified` in `data/studies.json`, and the Evidence view shows this count live.
+## Use of AI tools (disclosure)
+
+- Claude (Anthropic) helped me write the application code, styles, and parts of this README. I chose the hypothesis and the three papers, defined the criteria and classification rule and read all three papers.
 
 ## Repository layout
 
