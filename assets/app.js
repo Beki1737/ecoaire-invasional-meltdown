@@ -546,17 +546,7 @@ function renderEvidence() {
           <span><i style="background:var(--questioned)"></i>Questioned</span><span><i style="background:var(--undecided)"></i>Undecided</span></div>
         <p class="small muted" style="margin:0">${esc(wb.freshwater_note)} ${esc(wb.network_node_counts_note)}</p>
       </div>
-    </section>
-
-    <section class="section">
-      <div class="section-head"><h2>Human check of the extraction</h2>
-        <p>A language model drafted the fields; each is then checked against the paper. This bar updates from the data.</p></div>
-      <div class="card review-panel">
-        <div class="meter" aria-hidden="true"><span style="width:${w("verified")};background:var(--supported)"></span>
-          <span style="width:${w("corrected")};background:var(--meaning)"></span><span style="width:${w("ai_draft")};background:var(--context)"></span></div>
-        <span class="small"><b>${counts.verified}</b> verified · <b>${counts.corrected}</b> corrected · <b>${counts.ai_draft}</b> awaiting check · of ${total} fields</span>
-      </div>
-    </section>`;
+    </section>;
 }
 
 // ---------------------------------------------------------------- wiring per view
