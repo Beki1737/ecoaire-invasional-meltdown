@@ -546,7 +546,7 @@ function renderEvidence() {
           <span><i style="background:var(--questioned)"></i>Questioned</span><span><i style="background:var(--undecided)"></i>Undecided</span></div>
         <p class="small muted" style="margin:0">${esc(wb.freshwater_note)} ${esc(wb.network_node_counts_note)}</p>
       </div>
-    </section>;
+    </section> `;
 }
 
 // ---------------------------------------------------------------- wiring per view
